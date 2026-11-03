@@ -9,9 +9,16 @@ export function EmptyState({ onFocusInput }: EmptyStateProps) {
     <div
       className="empty-state"
       onClick={onFocusInput}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          onFocusInput?.();
+        }
+      }}
       role="button"
       tabIndex={0}
       title="Click to enter URL"
+      aria-label="Click to enter localhost URL"
     >
       <div className="empty-state-content">
         <div className="empty-state-icon-glow">

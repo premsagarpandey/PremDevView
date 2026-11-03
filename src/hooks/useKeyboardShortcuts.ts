@@ -24,7 +24,9 @@ export function useKeyboardShortcuts(handlers: ShortcutHandlers): void {
       switch (e.key) {
         case 'r':
         case 'R':
-          if (!e.ctrlKey) {
+          // Only trigger if modifier keys (Ctrl, Meta/Cmd, Alt) are not pressed
+          // to preserve browser reload (Ctrl+R / Cmd+R)
+          if (!e.ctrlKey && !e.metaKey && !e.altKey) {
             e.preventDefault();
             handlers.onRotate();
           }

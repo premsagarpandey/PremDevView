@@ -55,7 +55,7 @@ export function PhoneScreen({
 
     observer.observe(containerRef.current);
     return () => observer.disconnect();
-  }, [width]);
+  }, [width, height]);
 
   return (
     <div ref={containerRef} className="phone-screen">
@@ -72,7 +72,7 @@ export function PhoneScreen({
       )}
 
       {status === 'error' && errorType && (
-        <ErrorState type={errorType} message={errorMessage} />
+        <ErrorState type={errorType} message={errorMessage} onRetry={onReload} />
       )}
 
       {status === 'loading' && (

@@ -1,4 +1,3 @@
-import { useState, useEffect } from 'react';
 import { PhoneScreen } from './PhoneScreen';
 import { formatDisplayUrl } from '../utils/urlValidation';
 import type { ErrorType } from '../hooks/usePreview';
@@ -35,35 +34,15 @@ export function PhoneFrame({
 }: PhoneFrameProps) {
   const displayUrl = formatDisplayUrl(currentUrl);
 
-  const [internalDims, setInternalDims] = useState(dimensions);
-  const [internalLandscape, setInternalLandscape] = useState(isLandscape);
-  const [fadeOpacity, setFadeOpacity] = useState(1);
-
-  useEffect(() => {
-    if (isLandscape !== internalLandscape) {
-      setFadeOpacity(0);
-      const timer = setTimeout(() => {
-        setInternalDims(dimensions);
-        setInternalLandscape(isLandscape);
-        setFadeOpacity(1);
-      }, 180);
-      return () => clearTimeout(timer);
-    } else if (dimensions.width !== internalDims.width || dimensions.height !== internalDims.height) {
-      setInternalDims(dimensions);
-    }
-  }, [isLandscape, dimensions, internalLandscape, internalDims]);
-
   return (
     <div
       className="phone-frame-container"
       style={{
-        '--viewport-width': internalDims.width,
-        '--viewport-height': internalDims.height,
-        opacity: fadeOpacity,
-        transition: 'opacity 0.18s ease-in-out',
+        '--viewport-width': dimensions.width,
+        '--viewport-height': dimensions.height,
       } as React.CSSProperties}
     >
-      <div className={`phone-frame ${internalLandscape ? 'landscape' : ''}`}>
+      <div className={`phone-frame ${isLandscape ? 'landscape' : ''}`}>
         {/* Physical Camera & Sensor Notch */}
         <div className="phone-frame-camera"></div>
 
@@ -74,8 +53,8 @@ export function PhoneFrame({
             currentUrl={currentUrl}
             errorType={errorType || null}
             errorMessage={errorMessage || ''}
-            width={internalDims.width}
-            height={internalDims.height}
+            width={dimensions.width}
+            height={dimensions.height}
             iframeRef={iframeRef || { current: null }}
             onLoad={onIframeLoad || (() => {})}
             onError={onIframeError || (() => {})}

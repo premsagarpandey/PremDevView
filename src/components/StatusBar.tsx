@@ -27,9 +27,9 @@ export function StatusBar({
   }, []);
 
   return (
-    <div className="android-top-bar" aria-hidden="true">
+    <div className="android-top-bar">
       {/* Android System Status Bar */}
-      <div className="status-bar">
+      <div className="status-bar" aria-hidden="true">
         <span className="status-bar-time">{time}</span>
 
         <div className="status-bar-icons">
@@ -66,7 +66,20 @@ export function StatusBar({
         </button>
 
         {/* URL Pill */}
-        <div className="chrome-url-pill" onClick={onClick} role="button" tabIndex={0} title="Click to edit URL">
+        <div
+          className="chrome-url-pill"
+          onClick={onClick}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              onClick?.();
+            }
+          }}
+          role="button"
+          tabIndex={0}
+          title="Click to edit URL"
+          aria-label={`Current URL: ${displayUrl}. Click to edit.`}
+        >
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
             <path d="M7 11V7a5 5 0 0110 0v4" />
@@ -91,7 +104,7 @@ export function StatusBar({
         </button>
 
         {/* Tab Counter */}
-        <div className="chrome-tab-counter" title="1 Open Tab">1</div>
+        <div className="chrome-tab-counter" title="1 Open Tab" aria-label="1 Open Tab">1</div>
       </div>
     </div>
   );

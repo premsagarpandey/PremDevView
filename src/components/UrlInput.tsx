@@ -34,6 +34,12 @@ export function UrlInput({ defaultUrl, onSubmit }: UrlInputProps) {
     inputEl?.focus();
   };
 
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === 'Escape') {
+      setUrl('');
+    }
+  };
+
   return (
     <form className="url-input-form" onSubmit={handleSubmit} role="search">
       <div className="url-input-header">
@@ -58,6 +64,7 @@ export function UrlInput({ defaultUrl, onSubmit }: UrlInputProps) {
             className="url-input-field"
             value={url}
             onChange={(e) => setUrl(e.target.value)}
+            onKeyDown={handleKeyDown}
             placeholder="e.g. localhost:5173 or port 3000"
             autoComplete="off"
             spellCheck={false}
