@@ -4,13 +4,13 @@ export function AboutPage() {
   return (
     <main className="about">
       <div className="about-inner">
-        <h1 className="about-title">About PremDevView</h1>
+        <h1 className="about-title">About Prem Dev View (PremDevView)</h1>
 
         {/* About PremDevView Section */}
         <section className="about-section">
-          <h2>What is PremDevView?</h2>
+          <h2>What is Prem Dev View (PremDevView)?</h2>
           <p>
-            <strong>PremDevView</strong> is an ultra-fast, lightweight developer utility created by <strong>Prem Sagar Pandey</strong>, designed specifically to help web developers test, inspect, and experience their <strong>localhost and un-deployed web projects</strong> inside an authentic virtual smartphone environment.
+            <strong>Prem Dev View</strong> (also written as <strong>PremDevView</strong> or <strong>premdev view</strong>) is an ultra-fast, lightweight developer utility created by <strong>Prem Sagar Pandey</strong>, designed specifically to help web developers test, inspect, and experience their <strong>localhost and un-deployed web projects</strong> inside an authentic virtual smartphone environment.
           </p>
           <p>
             Standard browser developer tools (like Chrome DevTools device mode) shrink web pages artificially, but they fail to capture the authentic feeling, bezel padding, and true mobile proportions of a real physical device. PremDevView bridges this gap by giving developers a distraction-free, dedicated mobile preview workspace.

@@ -1,8 +1,17 @@
 {
   "buildCommand": "node ./node_modules/vite/bin/vite.js build",
   "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/how-to-use", "destination": "/how-to", "permanent": true }
+  ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/((?!how-to$|about$|about-developer$|.*\\..*).*)",
+      "destination": "/index.html"
+    }
   ],
   "headers": [
     {

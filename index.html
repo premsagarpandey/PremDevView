@@ -14,70 +14,67 @@
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="text/plain" title="LLMs Information" href="/llms.txt" />
 
     <!-- Content Security Policy -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://schema.org; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src *; connect-src 'self' ws: wss: http: https:;" />
 
-    <!-- Primary Metadata -->
-    <title>PremDevView — Localhost Mobile Preview Tool</title>
-    <meta name="title" content="PremDevView — Localhost Mobile Preview Tool" />
-    <meta name="description" content="PremDevView by Prem Sagar Pandey is an open-source developer utility to preview and test localhost servers and un-deployed web applications in an authentic virtual smartphone screen." />
-    <meta name="keywords" content="PremDevView, local host mobile preview, localhost mobile preview, responsive testing, mobile device simulator, web developer tool, Prem Sagar Pandey" />
+    <!-- SEO:START -->
+    <title>Prem Dev View (PremDevView) — Free Localhost Mobile Preview Tool</title>
+    <meta name="title" content="Prem Dev View (PremDevView) — Free Localhost Mobile Preview Tool" />
+    <meta name="description" content="Prem Dev View (PremDevView) by Prem Sagar Pandey is a free browser tool for local host mobile preview. Preview localhost:3000, 5173, 5500, and un-deployed web apps in an authentic virtual smartphone screen with live hot reload and landscape rotation." />
+    <meta name="keywords" content="prem dev view, Prem Dev View, PremDevView, premdev view, premdevview, local host mobile preview, localhost mobile preview, localhost phone preview, test localhost on mobile, preview localhost website on phone, undeployed website mobile preview, virtual smartphone simulator, Prem Sagar Pandey" />
     <meta name="author" content="Prem Sagar Pandey" />
-    <meta name="robots" content="index, follow" />
+    <meta name="creator" content="Prem Sagar Pandey" />
+    <meta name="publisher" content="Prem Sagar Pandey" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <link rel="canonical" href="https://prem-dev-view.vercel.app/" />
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://prem-dev-view.vercel.app/" />
-    <meta property="og:title" content="PremDevView — Localhost Mobile Preview Tool" />
-    <meta property="og:description" content="Instant localhost mobile preview for un-deployed web projects, engineered by Prem Sagar Pandey." />
+    <meta property="og:title" content="Prem Dev View (PremDevView) — Free Localhost Mobile Preview Tool" />
+    <meta property="og:description" content="Prem Dev View (PremDevView) by Prem Sagar Pandey is a free browser tool for local host mobile preview. Preview localhost:3000, 5173, 5500, and un-deployed web apps in an authentic virtual smartphone screen with live hot reload and landscape rotation." />
     <meta property="og:image" content="https://prem-dev-view.vercel.app/logo.png" />
     <meta property="og:site_name" content="PremDevView" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://prem-dev-view.vercel.app/" />
-    <meta name="twitter:title" content="PremDevView — Localhost Mobile Preview Tool" />
-    <meta name="twitter:description" content="Preview localhost:3000, 5173, and un-deployed websites in an authentic smartphone frame." />
+    <meta name="twitter:title" content="Prem Dev View (PremDevView) — Free Localhost Mobile Preview Tool" />
+    <meta name="twitter:description" content="Prem Dev View (PremDevView) by Prem Sagar Pandey is a free browser tool for local host mobile preview. Preview localhost:3000, 5173, 5500, and un-deployed web apps in an authentic virtual smartphone screen with live hot reload and landscape rotation." />
     <meta name="twitter:image" content="https://prem-dev-view.vercel.app/logo.png" />
 
-    <!-- Typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-
     <!-- Structured Data (JSON-LD) -->
-    <script type="application/ld+json">
+    <script id="premdevview-jsonld" type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "WebApplication",
+          "@type": "WebSite",
+          "@id": "https://prem-dev-view.vercel.app/#website",
+          "url": "https://prem-dev-view.vercel.app/",
+          "name": "Prem Dev View (PremDevView)",
+          "alternateName": ["PremDevView", "Prem Dev View", "prem dev view", "premdev view", "premdevview"]
+        },
+        {
+          "@type": ["WebApplication", "SoftwareApplication"],
           "@id": "https://prem-dev-view.vercel.app/#webapp",
-          "name": "PremDevView",
-          "alternateName": "Prem Dev View",
+          "name": "Prem Dev View (PremDevView)",
+          "alternateName": ["PremDevView", "Prem Dev View", "prem dev view"],
           "url": "https://prem-dev-view.vercel.app/",
           "applicationCategory": "DeveloperApplication",
           "operatingSystem": "All (Web Browser)",
-          "description": "An open-source developer utility created by Prem Sagar Pandey to test and preview localhost servers and un-deployed web applications inside an authentic virtual smartphone viewport.",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Prem Sagar Pandey",
-            "url": "https://github.com/premsagarpandey"
-          }
+          "description": "Prem Dev View (PremDevView) by Prem Sagar Pandey lets developers preview localhost servers and un-deployed web apps in a realistic virtual smartphone screen.",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "author": { "@id": "https://prem-dev-view.vercel.app/#person" }
         },
         {
           "@type": "Person",
           "@id": "https://prem-dev-view.vercel.app/#person",
           "name": "Prem Sagar Pandey",
           "jobTitle": "Full Stack Developer",
-          "url": "https://github.com/premsagarpandey",
+          "url": "https://prem-dev-view.vercel.app/about-developer",
           "sameAs": [
             "https://github.com/premsagarpandey",
             "https://www.linkedin.com/in/prem-sagar-pandey-2b0022382/",
@@ -87,13 +84,19 @@
       ]
     }
     </script>
+    <!-- SEO:END -->
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   </head>
   <body>
     <div id="root"></div>
     <noscript>
       <div style="padding: 32px; font-family: system-ui, sans-serif; text-align: center; color: #fff; background: #09090b; min-height: 100vh;">
-        <h1>PremDevView</h1>
-        <p>Please enable JavaScript to run PremDevView.</p>
+        <h1>Prem Dev View (PremDevView) — Localhost Mobile Preview Tool</h1>
+        <p>Created by Prem Sagar Pandey. Please enable JavaScript to use the interactive virtual smartphone simulator.</p>
       </div>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>

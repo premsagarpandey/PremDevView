@@ -15,14 +15,14 @@
   /* Scale dynamically based on viewport CSS variables while preserving aspect ratio */
   width: min(
     calc(var(--viewport-width) * 1px),
-    calc(92vw - 24px),
-    calc((88vh - 24px) * var(--viewport-width) / var(--viewport-height))
+    calc(100vw - 320px),
+    calc((84vh - 24px) * var(--viewport-width) / var(--viewport-height))
   );
 
   height: min(
     calc(var(--viewport-height) * 1px),
-    calc(88vh - 24px),
-    calc((92vw - 24px) * var(--viewport-height) / var(--viewport-width))
+    calc(84vh - 24px),
+    calc((100vw - 320px) * var(--viewport-height) / var(--viewport-width))
   );
 
   /* Matte obsidian bezel with brushed edges */
@@ -133,6 +133,16 @@
 
 @media (max-width: 768px) {
   .phone-frame {
+    width: min(
+      calc(var(--viewport-width) * 1px),
+      calc(92vw - 24px),
+      calc((88vh - 24px) * var(--viewport-width) / var(--viewport-height))
+    );
+    height: min(
+      calc(var(--viewport-height) * 1px),
+      calc(88vh - 24px),
+      calc((92vw - 24px) * var(--viewport-height) / var(--viewport-width))
+    );
     border-width: 8px;
     border-radius: 38px;
   }

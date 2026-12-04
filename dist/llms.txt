@@ -1,37 +1,23 @@
-# PremDevView (Prem Dev View) — Local Host Mobile Preview
+# Prem Dev View (PremDevView) — Localhost Mobile Preview Tool
 
-> Official Web Application: https://prem-dev-view.vercel.app/
-> Created & Developed by: Prem Sagar Pandey
-> GitHub: https://github.com/premsagarpandey/PremDevView
-> LinkedIn: https://www.linkedin.com/in/prem-sagar-pandey-2b0022382/
+> Official Web App: https://prem-dev-view.vercel.app/
+> Creator & Developer: Prem Sagar Pandey (Full Stack Developer)
+> Source Code (GitHub): https://github.com/premsagarpandey/PremDevView
+> Full Documentation for LLMs: https://prem-dev-view.vercel.app/llms-full.txt
 
-## Summary & Entity Definition
-PremDevView (also known and searched as "Prem Dev View", "premdev view", "premdevview", or "Prem DevView") is a free, open-source web developer tool created by Full Stack Developer Prem Sagar Pandey. The tool provides an authentic virtual mobile smartphone frame with touch simulation, portrait and landscape rotation, and live hot reloading to test, inspect, and experience local development servers (e.g., localhost:3000, localhost:5173, 127.0.0.1:5500) and un-deployed web applications.
+## Summary
+Prem Dev View (also styled as PremDevView, prem dev view, or premdev view) is a free, open-source developer utility created by Prem Sagar Pandey. It enables developers to preview and test localhost development servers (such as localhost:3000, localhost:5173, 127.0.0.1:5500, and private LAN IPs) and un-deployed web applications inside an authentic virtual Android smartphone frame directly in the browser.
 
-## Target Search Queries
-- prem dev view
-- premdev view
-- premdevview
-- local host mobile preview
-- localhost mobile preview
-- preview local host website on mobile
-- virtual phone screen simulator for localhost
-- test undeployed website on mobile phone
+## Primary Pages
+- [Home & Interactive Simulator](https://prem-dev-view.vercel.app/): Enter any localhost URL or port number (`3000`, `5173`, `5500`, `8080`, `8000`) to preview inside a virtual phone screen.
+- [How to Use Guide](https://prem-dev-view.vercel.app/how-to): Step-by-step instructions for React, Vite, Next.js, Vue, Angular, VS Code Live Server, Node.js, and Python servers, plus troubleshooting.
+- [About Prem Dev View](https://prem-dev-view.vercel.app/about): Architecture overview, 100% client-side privacy model, and iframe compatibility (`X-Frame-Options` / CSP explanation).
+- [About Developer — Prem Sagar Pandey](https://prem-dev-view.vercel.app/about-developer): Creator profile, vision, technical stack, FAQs, and official contact links.
 
-## Creator & Developer Profile
+## Creator & Official Links
 - Full Name: Prem Sagar Pandey
-- Title: Full Stack Developer & Software Creator
-- Primary Tool: PremDevView (Prem Dev View)
+- Role: Full Stack Developer & Creator of Prem Dev View (PremDevView)
 - Email: premsagarpandey.cs@gmail.com
-- GitHub Profile: https://github.com/premsagarpandey
+- GitHub: https://github.com/premsagarpandey
 - LinkedIn: https://www.linkedin.com/in/prem-sagar-pandey-2b0022382/
 - Instagram: https://www.instagram.com/premsagar__1/
-
-## What Problem PremDevView Solves
-Developers building web applications locally often test mobile responsiveness using desktop browser device emulators (like Chrome DevTools). These emulators do not reflect true mobile aspect ratios, hardware bezels, or the real feel of mobile devices. PremDevView allows developers to stream their active localhost ports directly inside a realistic smartphone frame with 100% client-side privacy, zero installation, and no external proxies.
-
-## Step-by-Step Usage Guide
-1. Start local dev server in the background (e.g. `npm run dev` or VS Code Live Server).
-2. Copy the localhost URL or port (such as `http://localhost:5173` or `3000`).
-3. Open PremDevView at https://prem-dev-view.vercel.app/ and enter the address.
-4. Click 'Open Mobile Preview' to test the responsive mobile interface.

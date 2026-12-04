@@ -5,13 +5,13 @@ export function HowToUsePage() {
     <main className="how-to-use">
       <div className="how-to-use-inner">
         <header className="how-to-use-header">
-          <h1 className="how-to-use-title">How to Use PremDevView</h1>
+          <h1 className="how-to-use-title">How to Use Prem Dev View (PremDevView)</h1>
           <p className="how-to-use-subtitle">
             A comprehensive, developer-friendly guide to testing your{' '}
             <span className="how-to-use-highlight">
-              localhost & un-deployed web projects
+              localhost &amp; un-deployed web projects
             </span>{' '}
-            in an authentic virtual mobile view.
+            in an authentic virtual mobile view with Prem Dev View by Prem Sagar Pandey.
           </p>
         </header>
 
@@ -67,13 +67,13 @@ export function HowToUsePage() {
 
         {/* Step 3 */}
         <section className="how-to-use-section">
-          <h2><span className="step-number">3</span> Paste & Preview</h2>
+          <h2><span className="step-number">3</span> Paste &amp; Preview</h2>
           <p>
-            Enter the address in the top toolbar on the <strong>Preview</strong> tab:
+            Enter the address in the control panel on the <strong>Preview</strong> tab:
           </p>
           <ul>
             <li>Paste your URL or type a port into the input box.</li>
-            <li>Click <strong>"Preview"</strong> or press <kbd className="kbd-shortcut">Enter ↵</kbd>.</li>
+            <li>Click <strong>&quot;Preview&quot;</strong> or press <kbd className="kbd-shortcut">Enter ↵</kbd>.</li>
             <li>Your un-deployed website immediately streams inside the phone screen.</li>
           </ul>
         </section>

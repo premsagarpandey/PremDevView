@@ -5,8 +5,9 @@ import { AboutPage } from './pages/AboutPage';
 import { HowToUsePage } from './pages/HowToUsePage';
 import { AboutDeveloperPage } from './pages/AboutDeveloperPage';
 import { useTheme } from './hooks/useTheme';
+import { ROUTE_META, buildStructuredData, type Page } from './seo/metadata';
 
-export type Page = 'home' | 'about' | 'how-to' | 'about-developer';
+export type { Page };
 
 const pathToPage: Record<string, Page> = {
   '/': 'home',
@@ -24,51 +25,77 @@ const pageToPath: Record<Page, string> = {
   'about-developer': '/about-developer',
 };
 
-const pageTitles: Record<Page, string> = {
-  home: 'PremDevView — Localhost Mobile Preview Tool',
-  'how-to': 'How to Use PremDevView — Step-by-Step Developer Guide',
-  about: 'About PremDevView — Architecture & Compatibility',
-  'about-developer': 'About Developer — Prem Sagar Pandey',
-};
-
-const pageDescriptions: Record<Page, string> = {
-  home: 'PremDevView by Prem Sagar Pandey is an open-source developer tool to preview and test localhost servers and un-deployed web applications in an authentic virtual smartphone screen.',
-  'how-to': 'Learn how to preview localhost:3000, 5173, and un-deployed web projects in an authentic virtual mobile viewport using PremDevView.',
-  about: 'PremDevView is a lightweight developer tool created by Prem Sagar Pandey to preview local servers and web projects in a realistic phone screen.',
-  'about-developer': 'Prem Sagar Pandey is a Full Stack Developer and software creator of PremDevView. Connect via GitHub, LinkedIn, or email.',
-};
-
-function getInitialPage(): Page {
-  if (typeof window === 'undefined') return 'home';
+function getInitialPage(fallback: Page = 'home'): Page {
+  if (typeof window === 'undefined') return fallback;
   const path = window.location.pathname.toLowerCase().replace(/\/$/, '') || '/';
-  return pathToPage[path] || 'home';
+  return pathToPage[path] || fallback;
 }
 
-function App() {
-  const [currentPage, setCurrentPage] = useState<Page>(getInitialPage);
+function setMetaTag(selector: string, attribute: 'content' | 'href', value: string) {
+  const el = document.querySelector(selector);
+  if (el) {
+    el.setAttribute(attribute, value);
+  }
+}
+
+interface AppProps {
+  initialPage?: Page;
+}
+
+function App({ initialPage = 'home' }: AppProps) {
+  const [currentPage, setCurrentPage] = useState<Page>(() => getInitialPage(initialPage));
   const { theme, toggleTheme } = useTheme();
 
   const syncMeta = useCallback((page: Page) => {
-    document.title = pageTitles[page] || pageTitles.home;
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.setAttribute('content', pageDescriptions[page] || pageDescriptions.home);
+    const meta = ROUTE_META[page] || ROUTE_META.home;
+    document.title = meta.title;
+
+    setMetaTag('meta[name="title"]', 'content', meta.title);
+    setMetaTag('meta[name="description"]', 'content', meta.description);
+    setMetaTag('meta[name="keywords"]', 'content', meta.keywords);
+    setMetaTag('link[rel="canonical"]', 'href', meta.canonical);
+
+    setMetaTag('meta[property="og:type"]', 'content', meta.ogType);
+    setMetaTag('meta[property="og:url"]', 'content', meta.canonical);
+    setMetaTag('meta[property="og:title"]', 'content', meta.title);
+    setMetaTag('meta[property="og:description"]', 'content', meta.description);
+
+    setMetaTag('meta[name="twitter:url"]', 'content', meta.canonical);
+    setMetaTag('meta[name="twitter:title"]', 'content', meta.title);
+    setMetaTag('meta[name="twitter:description"]', 'content', meta.description);
+
+    const ldScript = document.getElementById('premdevview-jsonld');
+    if (ldScript) {
+      ldScript.textContent = JSON.stringify(buildStructuredData(page));
     }
   }, []);
 
-  const handleNavigate = useCallback((page: string) => {
-    const targetPage = (pathToPage[page] || page) as Page;
-    setCurrentPage(targetPage);
-    const targetPath = pageToPath[targetPage] || '/';
-    if (window.location.pathname !== targetPath) {
-      window.history.pushState({ page: targetPage }, '', targetPath);
-    }
-    syncMeta(targetPage);
-    window.scrollTo(0, 0);
-  }, [syncMeta]);
+  const handleNavigate = useCallback(
+    (page: string) => {
+      const targetPage = (pathToPage[page] || page) as Page;
+      const validPage: Page = ROUTE_META[targetPage] ? targetPage : 'home';
+      setCurrentPage(validPage);
+      const targetPath = pageToPath[validPage] || '/';
+      if (window.location.pathname !== targetPath) {
+        window.history.pushState({ page: validPage }, '', targetPath);
+      }
+      syncMeta(validPage);
+      window.scrollTo(0, 0);
+    },
+    [syncMeta]
+  );
 
-  // Handle browser back and forward navigation
+  // Normalize alias routes (/home, /how-to-use) and handle browser history navigation
   useEffect(() => {
+    const normalizedPath = window.location.pathname.toLowerCase().replace(/\/$/, '') || '/';
+    const matched = pathToPage[normalizedPath];
+    if (matched) {
+      const canonicalPath = pageToPath[matched];
+      if (normalizedPath !== canonicalPath) {
+        window.history.replaceState({ page: matched }, '', canonicalPath);
+      }
+    }
+
     const handlePopState = () => {
       const path = window.location.pathname.toLowerCase().replace(/\/$/, '') || '/';
       const matchedPage = pathToPage[path] || 'home';
@@ -91,7 +118,7 @@ function App() {
         toggleTheme={toggleTheme}
       />
       <div className="app-content">
-        {currentPage === 'home' && <HomePage />}
+        {currentPage === 'home' && <HomePage onNavigate={handleNavigate} />}
         {currentPage === 'about' && <AboutPage />}
         {currentPage === 'how-to' && <HowToUsePage />}
         {currentPage === 'about-developer' && <AboutDeveloperPage />}

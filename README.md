@@ -14,8 +14,9 @@
 **PremDevView** (also referred to as **Prem Dev View**) is an open-source developer utility engineered by **Prem Sagar Pandey**. It is designed specifically for web developers and frontend engineers who want to preview and test their local development servers (e.g. `localhost:3000`, `localhost:5173`, `127.0.0.1:5500`, or Vite/React/Next.js/Live Server) inside an authentic virtual mobile phone screen without deploying or configuring external tunnels.
 
 Official Web App: **[https://prem-dev-view.vercel.app/](https://prem-dev-view.vercel.app/)**  
-About Developer: **[https://prem-dev-view.vercel.app/about-developer](https://prem-dev-view.vercel.app/about-developer)**  
 How to Use Guide: **[https://prem-dev-view.vercel.app/how-to](https://prem-dev-view.vercel.app/how-to)**  
+About Prem Dev View: **[https://prem-dev-view.vercel.app/about](https://prem-dev-view.vercel.app/about)**  
+About Developer: **[https://prem-dev-view.vercel.app/about-developer](https://prem-dev-view.vercel.app/about-developer)**  
 
 ---
 
@@ -33,8 +34,8 @@ How to Use Guide: **[https://prem-dev-view.vercel.app/how-to](https://prem-dev-v
 
 1. **Start your local development server:** Run `npm run dev`, `npm start`, or open VS Code Live Server (`http://127.0.0.1:5500/`).
 2. **Copy your local address or port:** Copy your localhost URL (e.g. `http://localhost:5173` or port number `3000`).
-3. **Open PremDevView:** Visit [https://prem-dev-view.vercel.app/](https://prem-dev-view.vercel.app/).
-4. **Paste and Launch:** Paste your URL into the address bar and click **Open Mobile Preview**.
+3. **Open Prem Dev View (PremDevView):** Visit [https://prem-dev-view.vercel.app/](https://prem-dev-view.vercel.app/).
+4. **Paste and Launch:** Paste your URL or port into the input box and click **Preview** (or press Enter).
 5. **Test Responsiveness:** Test UI layouts, responsive breakpoints, and mobile interactions live with hot module reload.
 
 ---

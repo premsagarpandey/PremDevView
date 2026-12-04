@@ -1,0 +1,46 @@
+# Prem Dev View (PremDevView) — Complete Technical & Product Reference
+
+Official Website: https://prem-dev-view.vercel.app/
+How to Use Guide: https://prem-dev-view.vercel.app/how-to
+About Prem Dev View: https://prem-dev-view.vercel.app/about
+About Developer (Prem Sagar Pandey): https://prem-dev-view.vercel.app/about-developer
+GitHub Repository: https://github.com/premsagarpandey/PremDevView
+License: MIT (100% Free & Open Source)
+
+## What is Prem Dev View (PremDevView)?
+Prem Dev View (commonly searched as "prem dev view", "premdev view", "premdevview", or "PremDevView") is an open-source browser-based mobile device preview tool created and maintained by Full Stack Developer Prem Sagar Pandey.
+
+It is specifically built for web developers and frontend engineers who need to preview and test localhost development servers and un-deployed web projects inside a realistic virtual smartphone screen without deploying code, installing browser extensions, or creating external proxy tunnels.
+
+## Core Capabilities
+1. Direct Localhost & LAN Streaming:
+   - Accepts full URLs (`http://localhost:5173`), leading-colon ports (`:3000`), bare port numbers (`3000`, `5173`, `5500`, `8080`, `8000`), loopback IP (`127.0.0.1:5500`), `0.0.0.0` (automatically normalized to `localhost`), and private network IPv4 addresses (`192.168.x.x`, `10.x.x.x`, `172.16-31.x.x`).
+   - One-click quick-launch chips for `:3000`, `:5173`, `:5500`, `:8080`, and `:8000`.
+2. Authentic Virtual Smartphone Viewport:
+   - Default mobile viewport: 390 × 844 px (Portrait) and 844 × 390 px (Landscape).
+   - Realistic phone bezel, punch-hole camera, Android status bar, and mobile Chrome-style address bar.
+   - Instant Portrait / Landscape rotation via button click or keyboard shortcut `R`.
+3. Preview Navigation Controls:
+   - Dedicated Back, Forward, Home (returns to root origin), and Reload controls.
+   - Responsive auto-scaling to fit laptop, desktop, and mobile screens cleanly.
+4. Developer Ergonomics & Themes:
+   - Light and Dark workspace modes persisted locally in browser storage.
+   - Zero ads, zero login, zero tracking, 100% client-side execution.
+
+## How to Use Prem Dev View Step-by-Step
+1. Start your local development server in your terminal or editor (e.g. `npm run dev`, `npm start`, `python app.py`, or VS Code "Open with Live Server").
+2. Open https://prem-dev-view.vercel.app/.
+3. Enter your localhost address or port number (e.g. `http://localhost:5173` or `3000`) into the input box and click **Preview** (or press Enter).
+4. Test responsive design, touch targets, scroll behavior, and toggle Landscape/Portrait mode (`R`).
+
+## Compatibility & Security Notes
+- Supported: Local development servers (`localhost`, `127.0.0.1`, local LAN IPs) and deployed staging sites/portfolios on Vercel, Netlify, GitHub Pages, or Render that permit embedding.
+- Blocked by Browser Security: Commercial platforms such as Google, Facebook, Instagram, and banking portals send `X-Frame-Options: DENY` or strict `Content-Security-Policy` headers blocking third-party iframes. Prem Dev View strictly respects browser security standards.
+
+## Creator Profile — Prem Sagar Pandey
+- Name: Prem Sagar Pandey
+- Title: Full Stack Developer & Creator of Prem Dev View (PremDevView)
+- Email: premsagarpandey.cs@gmail.com
+- GitHub: https://github.com/premsagarpandey
+- LinkedIn: https://www.linkedin.com/in/prem-sagar-pandey-2b0022382/
+- Instagram: https://www.instagram.com/premsagar__1/
