@@ -5,6 +5,7 @@ export const SITE_NAME = 'PremDevView';
 export const BRAND_SPACED = 'Prem Dev View';
 export const CREATOR_NAME = 'Prem Sagar Pandey';
 export const CREATOR_EMAIL = 'premsagarpandey.cs@gmail.com';
+export const PORTFOLIO_URL = 'https://premsagarpandey.is-a.dev/';
 export const GITHUB_PROFILE = 'https://github.com/premsagarpandey';
 export const GITHUB_REPO = 'https://github.com/premsagarpandey/PremDevView';
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/prem-sagar-pandey-2b0022382/';
@@ -67,11 +68,11 @@ export const ROUTE_META: Record<Page, RouteMeta> = {
     page: 'about-developer',
     path: '/about-developer',
     outFile: 'about-developer.html',
-    title: 'Prem Sagar Pandey — Developer & Creator of Prem Dev View (PremDevView)',
+    title: 'Prem Sagar Pandey — Portfolio, Developer & Creator of Prem Dev View (PremDevView)',
     description:
-      'Meet Prem Sagar Pandey, Full Stack Developer and creator of Prem Dev View (PremDevView). Connect via GitHub, LinkedIn, Instagram, or email and explore the vision behind PremDevView.',
+      'Meet Prem Sagar Pandey, Full Stack Developer and creator of Prem Dev View (PremDevView). Visit his official portfolio website at premsagarpandey.is-a.dev or connect via GitHub, LinkedIn, Instagram, and email.',
     keywords:
-      'Prem Sagar Pandey, premsagarpandey, Prem Dev View creator, PremDevView developer, Full Stack Developer Prem Sagar Pandey',
+      'Prem Sagar Pandey, premsagarpandey, premsagarpandey.is-a.dev, Prem Sagar Pandey website, Prem Sagar Pandey portfolio, Prem Dev View creator, PremDevView developer, Full Stack Developer Prem Sagar Pandey',
     canonical: `${SITE_URL}/about-developer`,
     ogType: 'profile',
     breadcrumbName: 'About Developer',
@@ -110,7 +111,12 @@ export const DEVELOPER_FAQS = [
   {
     question: 'Who is Prem Sagar Pandey?',
     answer:
-      'Prem Sagar Pandey is a Full Stack Developer and software creator of Prem Dev View (PremDevView), dedicated to building fast, zero-friction developer utilities and modern web applications.',
+      'Prem Sagar Pandey is a Full Stack Developer and software creator of Prem Dev View (PremDevView), dedicated to building fast, zero-friction developer utilities and modern web applications. His official personal website and portfolio is https://premsagarpandey.is-a.dev/.',
+  },
+  {
+    question: "What is Prem Sagar Pandey's official website and portfolio?",
+    answer:
+      'Prem Sagar Pandey\'s official personal website and developer portfolio is https://premsagarpandey.is-a.dev/, featuring his projects, skills, and contact details.',
   },
   {
     question: 'Why did Prem Sagar Pandey build Prem Dev View (PremDevView)?',
@@ -120,7 +126,7 @@ export const DEVELOPER_FAQS = [
   {
     question: 'How can I collaborate or reach out to Prem Sagar Pandey?',
     answer:
-      'You can reach out via email at premsagarpandey.cs@gmail.com or connect through LinkedIn, Instagram, and GitHub (@premsagarpandey).',
+      'You can visit his website at https://premsagarpandey.is-a.dev/, reach out via email at premsagarpandey.cs@gmail.com, or connect through LinkedIn, Instagram, and GitHub (@premsagarpandey).',
   },
 ] as const;
 
@@ -133,11 +139,12 @@ function buildBaseNodes() {
       alternateName: ['Prem Pandey', 'premsagarpandey'],
       jobTitle: 'Full Stack Developer',
       description:
-        'Prem Sagar Pandey is a Full Stack Developer and creator of Prem Dev View (PremDevView), a free localhost mobile preview tool for web developers.',
-      url: `${SITE_URL}/about-developer`,
+        'Prem Sagar Pandey is a Full Stack Developer and creator of Prem Dev View (PremDevView), a free localhost mobile preview tool for web developers. Official portfolio website: https://premsagarpandey.is-a.dev/.',
+      url: PORTFOLIO_URL,
+      mainEntityOfPage: `${SITE_URL}/about-developer`,
       image: LOGO_URL,
       email: `mailto:${CREATOR_EMAIL}`,
-      sameAs: [GITHUB_PROFILE, LINKEDIN_URL, INSTAGRAM_URL, GITHUB_REPO],
+      sameAs: [PORTFOLIO_URL, GITHUB_PROFILE, LINKEDIN_URL, INSTAGRAM_URL, GITHUB_REPO],
       knowsAbout: [
         'Full Stack Web Development',
         'React',

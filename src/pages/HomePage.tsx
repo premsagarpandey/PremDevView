@@ -5,6 +5,7 @@ import { PhoneFrame } from '../components/PhoneFrame';
 import { UrlInput } from '../components/UrlInput';
 import {
   HOME_FAQS,
+  PORTFOLIO_URL,
   GITHUB_REPO,
   GITHUB_PROFILE,
   LINKEDIN_URL,
@@ -266,6 +267,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <a href="/how-to" onClick={(e) => handleInternalLink(e, 'how-to')}>How to Use Guide</a>
               <a href="/about" onClick={(e) => handleInternalLink(e, 'about')}>Architecture &amp; Compatibility</a>
               <a href="/about-developer" onClick={(e) => handleInternalLink(e, 'about-developer')}>About Prem Sagar Pandey</a>
+              <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">Prem Sagar Pandey Website</a>
               <a href={GITHUB_REPO} target="_blank" rel="noopener noreferrer">GitHub Repository</a>
               <a href={GITHUB_PROFILE} target="_blank" rel="noopener noreferrer">GitHub Profile</a>
               <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn</a>

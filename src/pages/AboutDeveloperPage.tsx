@@ -1,5 +1,6 @@
 import {
   DEVELOPER_FAQS,
+  PORTFOLIO_URL,
   GITHUB_PROFILE,
   GITHUB_REPO,
   LINKEDIN_URL,
@@ -16,7 +17,8 @@ export function AboutDeveloperPage() {
         <header className="about-dev-header-intro">
           <h1 className="about-dev-page-title">About Developer — Prem Sagar Pandey</h1>
           <p className="about-dev-page-subtitle">
-            Meet Prem Sagar Pandey, creator of Prem Dev View (PremDevView). Connect, collaborate, or explore the open-source repository.
+            Meet Prem Sagar Pandey, creator of Prem Dev View (PremDevView). Visit his portfolio at{' '}
+            <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">premsagarpandey.is-a.dev</a>, connect, or explore the repository.
           </p>
         </header>
 
@@ -31,6 +33,24 @@ export function AboutDeveloperPage() {
           </div>
 
           <div className="about-dev-links">
+            {/* Personal Website / Portfolio */}
+            <a
+              href={PORTFOLIO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="about-pill-btn"
+              aria-label="Visit Prem Sagar Pandey's official portfolio website"
+            >
+              <span className="about-pill-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                  <path d="M2 12h20" />
+                </svg>
+              </span>
+              <span>premsagarpandey.is-a.dev</span>
+            </a>
+
             {/* Email */}
             <a
               href={`mailto:${CREATOR_EMAIL}`}
@@ -121,7 +141,8 @@ export function AboutDeveloperPage() {
             <li><strong>Primary Tool:</strong> Prem Dev View (PremDevView) — Localhost Mobile Preview</li>
             <li><strong>Specialization:</strong> Full Stack Web Development, Developer Utilities</li>
             <li><strong>Core Technologies:</strong> React, TypeScript, JavaScript, HTML5, CSS3, REST APIs</li>
-            <li><strong>Official Website:</strong> <a href={`${SITE_URL}/`}>prem-dev-view.vercel.app</a></li>
+            <li><strong>Personal Website (Portfolio):</strong> <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">premsagarpandey.is-a.dev</a></li>
+            <li><strong>PremDevView Website:</strong> <a href={`${SITE_URL}/`}>prem-dev-view.vercel.app</a></li>
             <li><strong>Source Code (GitHub):</strong> <a href={GITHUB_REPO} target="_blank" rel="noopener noreferrer">github.com/premsagarpandey/PremDevView</a></li>
             <li><strong>GitHub Profile:</strong> <a href={GITHUB_PROFILE} target="_blank" rel="noopener noreferrer">github.com/premsagarpandey</a></li>
             <li><strong>LinkedIn:</strong> <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">linkedin.com/in/prem-sagar-pandey</a></li>
@@ -146,7 +167,7 @@ export function AboutDeveloperPage() {
         <section className="about-dev-section about-dev-connect-card">
           <h3>Let&apos;s Connect &amp; Build Together</h3>
           <p>
-            Have ideas, feature requests for Prem Dev View (PremDevView), or opportunities to collaborate? Connect on LinkedIn, GitHub, or send an email anytime!
+            Have ideas, feature requests for Prem Dev View (PremDevView), or opportunities to collaborate? Visit <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">premsagarpandey.is-a.dev</a>, connect on LinkedIn or GitHub, or send an email anytime!
           </p>
         </section>
       </div>
