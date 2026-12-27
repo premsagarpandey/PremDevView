@@ -31,7 +31,7 @@ export const ROUTE_META: Record<Page, RouteMeta> = {
     outFile: 'index.html',
     title: 'Prem Dev View (PremDevView) — Free Localhost Mobile Preview Tool',
     description:
-      'Prem Dev View (PremDevView) by Prem Sagar Pandey is a free browser tool for local host mobile preview. Preview localhost:3000, 5173, 5500, and un-deployed web apps in an authentic virtual smartphone screen with live hot reload and landscape rotation.',
+      'Prem Dev View (PremDevView) by Prem Sagar Pandey: free browser tool for localhost mobile preview of ports 3000, 5173 & 5500 in a virtual phone screen.',
     keywords:
       'prem dev view, Prem Dev View, PremDevView, premdev view, premdevview, local host mobile preview, localhost mobile preview, localhost phone preview, test localhost on mobile, preview localhost website on phone, undeployed website mobile preview, virtual smartphone simulator, Prem Sagar Pandey',
     canonical: `${SITE_URL}/`,
@@ -42,9 +42,9 @@ export const ROUTE_META: Record<Page, RouteMeta> = {
     page: 'how-to',
     path: '/how-to',
     outFile: 'how-to.html',
-    title: 'How to Use Prem Dev View (PremDevView) — Localhost Mobile Preview Guide',
+    title: 'How to Use Prem Dev View (PremDevView) — Localhost Preview Guide',
     description:
-      'Step-by-step developer guide for Prem Dev View (PremDevView) by Prem Sagar Pandey: preview localhost:3000, 5173, VS Code Live Server (5500), and local network IPs inside a virtual phone viewport.',
+      'Step-by-step guide to Prem Dev View (PremDevView) by Prem Sagar Pandey: preview localhost:3000, 5173, 5500 & LAN IPs inside a virtual phone screen.',
     keywords:
       'how to use prem dev view, PremDevView guide, preview localhost on mobile, localhost 3000 mobile view, localhost 5173 phone preview, live server 5500 mobile preview, Prem Sagar Pandey',
     canonical: `${SITE_URL}/how-to`,
@@ -57,7 +57,7 @@ export const ROUTE_META: Record<Page, RouteMeta> = {
     outFile: 'about.html',
     title: 'About Prem Dev View (PremDevView) — Architecture & Compatibility',
     description:
-      'Learn about Prem Dev View (PremDevView), engineered by Prem Sagar Pandey: direct localhost streaming, hardware-accurate phone viewport, 100% client-side privacy, and iframe security compatibility.',
+      'How Prem Dev View (PremDevView) by Prem Sagar Pandey works: direct localhost streaming, virtual phone viewport, privacy & iframe compatibility.',
     keywords:
       'about prem dev view, about PremDevView, localhost preview architecture, responsive web testing tool, X-Frame-Options compatibility, Prem Sagar Pandey',
     canonical: `${SITE_URL}/about`,
@@ -68,9 +68,9 @@ export const ROUTE_META: Record<Page, RouteMeta> = {
     page: 'about-developer',
     path: '/about-developer',
     outFile: 'about-developer.html',
-    title: 'Prem Sagar Pandey — Portfolio, Developer & Creator of Prem Dev View (PremDevView)',
+    title: 'Prem Sagar Pandey — Creator of Prem Dev View (PremDevView)',
     description:
-      'Meet Prem Sagar Pandey, Full Stack Developer and creator of Prem Dev View (PremDevView). Visit his official portfolio website at premsagarpandey.is-a.dev or connect via GitHub, LinkedIn, Instagram, and email.',
+      'Prem Sagar Pandey, creator of Prem Dev View (PremDevView). Visit his portfolio at premsagarpandey.is-a.dev or connect on GitHub, LinkedIn & email.',
     keywords:
       'Prem Sagar Pandey, premsagarpandey, premsagarpandey.is-a.dev, Prem Sagar Pandey website, Prem Sagar Pandey portfolio, Prem Dev View creator, PremDevView developer, Full Stack Developer Prem Sagar Pandey',
     canonical: `${SITE_URL}/about-developer`,
