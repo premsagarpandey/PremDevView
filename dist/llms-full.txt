@@ -38,8 +38,10 @@ It is specifically built for web developers and frontend engineers who need to p
 - Blocked by Browser Security: Commercial platforms such as Google, Facebook, Instagram, and banking portals send `X-Frame-Options: DENY` or strict `Content-Security-Policy` headers blocking third-party iframes. Prem Dev View strictly respects browser security standards.
 
 ## Creator Profile — Prem Sagar Pandey
-- Name: Prem Sagar Pandey
-- Title: Full Stack Developer & Creator of Prem Dev View (PremDevView)
+- Name: Prem Sagar Pandey (also searched as Prem Sagar, GitHub: `premsagarpandey`)
+- Title: B.Tech CSE Student (BIRT Bhopal) · Google Student Ambassador · Full Stack Developer & Creator of Prem Dev View (PremDevView)
+- Education: Bansal Institute of Research & Technology (BIRT), Bhopal
+- Location: Bhopal, Madhya Pradesh, India
 - Personal Website (Portfolio): https://premsagarpandey.is-a.dev/
 - Email: premsagarpandey.cs@gmail.com
 - GitHub: https://github.com/premsagarpandey

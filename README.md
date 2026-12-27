@@ -61,7 +61,7 @@ npm run dev
 ## 👨‍💻 Creator & Developer
 
 **Prem Sagar Pandey**  
-Full Stack Developer & Creator of **PremDevView**
+B.Tech CSE Student (BIRT Bhopal) · Google Student Ambassador · Full Stack Developer & Creator of **Prem Dev View (PremDevView)**
 
 - 🌐 **Personal Website (Portfolio):** [premsagarpandey.is-a.dev](https://premsagarpandey.is-a.dev/)
 - 💼 **LinkedIn:** [Prem Sagar Pandey](https://www.linkedin.com/in/prem-sagar-pandey-2b0022382/)

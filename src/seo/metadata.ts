@@ -111,7 +111,7 @@ export const DEVELOPER_FAQS = [
   {
     question: 'Who is Prem Sagar Pandey?',
     answer:
-      'Prem Sagar Pandey is a Full Stack Developer and software creator of Prem Dev View (PremDevView), dedicated to building fast, zero-friction developer utilities and modern web applications. His official personal website and portfolio is https://premsagarpandey.is-a.dev/.',
+      'Prem Sagar Pandey is a B.Tech Computer Science student at Bansal Institute of Research & Technology (BIRT), Bhopal, Google Student Ambassador, and Full Stack Developer who created Prem Dev View (PremDevView). His official portfolio website is https://premsagarpandey.is-a.dev/.',
   },
   {
     question: "What is Prem Sagar Pandey's official website and portfolio?",
@@ -136,20 +136,33 @@ function buildBaseNodes() {
       '@type': 'Person',
       '@id': `${SITE_URL}/#person`,
       name: CREATOR_NAME,
-      alternateName: ['Prem Pandey', 'premsagarpandey'],
-      jobTitle: 'Full Stack Developer',
+      alternateName: ['Prem Sagar', 'Prem Pandey', 'premsagarpandey'],
+      jobTitle: 'B.Tech CSE Student & Full Stack Developer',
       description:
-        'Prem Sagar Pandey is a Full Stack Developer and creator of Prem Dev View (PremDevView), a free localhost mobile preview tool for web developers. Official portfolio website: https://premsagarpandey.is-a.dev/.',
+        'Prem Sagar Pandey is a B.Tech Computer Science student at Bansal Institute of Research & Technology (BIRT), Bhopal, Google Student Ambassador, and creator of Prem Dev View (PremDevView). Official portfolio website: https://premsagarpandey.is-a.dev/.',
       url: PORTFOLIO_URL,
       mainEntityOfPage: `${SITE_URL}/about-developer`,
       image: LOGO_URL,
       email: `mailto:${CREATOR_EMAIL}`,
+      affiliation: {
+        '@type': 'CollegeOrUniversity',
+        name: 'Bansal Institute of Research & Technology, Bhopal',
+      },
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Bhopal',
+        addressRegion: 'Madhya Pradesh',
+        addressCountry: 'IN',
+      },
       sameAs: [PORTFOLIO_URL, GITHUB_PROFILE, LINKEDIN_URL, INSTAGRAM_URL, GITHUB_REPO],
       knowsAbout: [
         'Full Stack Web Development',
         'React',
         'TypeScript',
         'JavaScript',
+        'Vite',
+        'Firebase',
+        'C++',
         'Responsive Web Design',
         'Developer Tools',
         'Localhost Mobile Preview',
@@ -199,6 +212,7 @@ function buildBaseNodes() {
       codeRepository: GITHUB_REPO,
       image: LOGO_URL,
       screenshot: LOGO_URL,
+      sameAs: [GITHUB_REPO, `${PORTFOLIO_URL}#project-prem-dev-view`],
       description:
         'Prem Dev View (PremDevView) by Prem Sagar Pandey allows developers to preview and test localhost servers (3000, 5173, 5500, 8080, 8000) and un-deployed web applications in an authentic virtual smartphone frame.',
       offers: {

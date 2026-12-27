@@ -1,3 +1,4 @@
+import { PORTFOLIO_URL } from '../seo/metadata';
 import './AboutPage.css';
 
 export function AboutPage() {
@@ -69,7 +70,8 @@ export function AboutPage() {
         {/* Footer */}
         <section className="about-section about-section-footer">
           <p>
-            <strong>PremDevView</strong> · Built with precision by <strong>Prem Sagar Pandey</strong>
+            <strong>Prem Dev View (PremDevView)</strong> · Built with precision by{' '}
+            <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer"><strong>Prem Sagar Pandey</strong></a>
           </p>
         </section>
       </div>

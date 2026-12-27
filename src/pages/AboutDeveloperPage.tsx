@@ -138,9 +138,11 @@ export function AboutDeveloperPage() {
           <h3>Developer Overview &amp; Quick Facts</h3>
           <ul className="about-dev-facts-list">
             <li><strong>Developer &amp; Creator:</strong> Prem Sagar Pandey</li>
+            <li><strong>Role:</strong> B.Tech CSE Student (BIRT Bhopal) · Google Student Ambassador · Full Stack Developer</li>
+            <li><strong>Location:</strong> Bhopal, Madhya Pradesh, India</li>
             <li><strong>Primary Tool:</strong> Prem Dev View (PremDevView) — Localhost Mobile Preview</li>
             <li><strong>Specialization:</strong> Full Stack Web Development, Developer Utilities</li>
-            <li><strong>Core Technologies:</strong> React, TypeScript, JavaScript, HTML5, CSS3, REST APIs</li>
+            <li><strong>Core Technologies:</strong> React, TypeScript, JavaScript, Vite, Firebase, C++, HTML5, CSS3</li>
             <li><strong>Personal Website (Portfolio):</strong> <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">premsagarpandey.is-a.dev</a></li>
             <li><strong>PremDevView Website:</strong> <a href={`${SITE_URL}/`}>prem-dev-view.vercel.app</a></li>
             <li><strong>Source Code (GitHub):</strong> <a href={GITHUB_REPO} target="_blank" rel="noopener noreferrer">github.com/premsagarpandey/PremDevView</a></li>

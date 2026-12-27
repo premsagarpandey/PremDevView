@@ -15,8 +15,9 @@ Prem Dev View (also styled as PremDevView, prem dev view, or premdev view) is a 
 - [About Developer — Prem Sagar Pandey](https://prem-dev-view.vercel.app/about-developer): Creator profile, vision, technical stack, FAQs, and official contact links.
 
 ## Creator & Official Links
-- Full Name: Prem Sagar Pandey
-- Role: Full Stack Developer & Creator of Prem Dev View (PremDevView)
+- Full Name: Prem Sagar Pandey (also searched as Prem Sagar, GitHub: `premsagarpandey`)
+- Role: B.Tech CSE Student at Bansal Institute of Research & Technology (BIRT), Bhopal · Google Student Ambassador · Full Stack Developer & Creator of Prem Dev View (PremDevView)
+- Location: Bhopal, Madhya Pradesh, India
 - Personal Website (Portfolio): https://premsagarpandey.is-a.dev/
 - Email: premsagarpandey.cs@gmail.com
 - GitHub: https://github.com/premsagarpandey
